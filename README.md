@@ -27,5 +27,5 @@ Sınıflandırma: Eğitilmiş lojistik regresyon fonksiyonu, metnin ağırlık s
 Entegrasyon ve Hibrit Filtreleme
 Kaynak veri seti İngilizce odaklı olduğundan, Türkçe metinlerdeki başarı oranını artırmak amacıyla sisteme kural tabanlı bir Türkçe filtreleme modülü entegre edilmiştir. Bu sayede sistem, hibrit bir yapıda çalışarak yerel dildeki istenmeyen anahtar kelimeleri de yakalayabilmektedir.
 
-Sonuç
+Sonuç:
 Geliştirilen filtreleme motoru, yüksek doğruluk oranıyla istenmeyen mesajları tespit ederek kullanıcı arayüzü üzerinden raporlayabilmektedir.
